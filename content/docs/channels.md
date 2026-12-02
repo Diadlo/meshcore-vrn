@@ -8,11 +8,13 @@ title = 'Каналы'
 
 ### Public
 
-Общалка для новичков, обычно здесь тишина, поэтому пишут в канале [vrnTalks](#vrntalks) виден на карте покрытия (MeshCoretel). По умолчанию добавлен в ноду.
+Общалка для новичков, виден на карте покрытия (MeshCoretel). По умолчанию добавлен в ноду.
+Обычно здесь тишина, поэтому пишут в канале [vrnTalks](#vrntalks).
 
 ### #public_mco
 
-Чат с поддержкой сжатия MCMP v3 (только для [MCO Advanced](https://t.me/mcoadvanced)). Настройка канала — в разделе [про MCO Advanced](/docs/clients#mco-advanced).
+Чат с поддержкой сжатия MCMP v3 (только для [MCO Advanced](https://t.me/mcoadvanced)).
+Настройка канала — в разделе [про MCO Advanced](/docs/clients#mco-advanced).
 
 ### #links
 
